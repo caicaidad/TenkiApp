@@ -1,0 +1,17 @@
+{
+  "name": "智能天气",
+  "short_name": "天气",
+  "description": "美观易用的天气应用",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
